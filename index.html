@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinapse Fisioterapia Especializada | Salvador – BA</title>
+<meta name="description" content="Fisioterapia neurofuncional, vestibular e ocular, RPG e atendimento domiciliar em Salvador e Litoral Norte. Equipe especializada há 8 anos. Agende sua avaliação pelo WhatsApp.">
+<meta name="theme-color" content="#1F4F8F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sinapse Fisioterapia Especializada | Salvador – BA">
+<meta property="og:description" content="Reabilitação neurofuncional, vestibular e ocular, RPG e atendimento domiciliar. Agende sua avaliação.">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F4F8F'/%3E%3Ccircle cx='24' cy='26' r='9' fill='%236DB33F'/%3E%3Ccircle cx='40' cy='24' r='9' fill='%23F2B705'/%3E%3Ccircle cx='38' cy='40' r='9' fill='%23D9382B'/%3E%3Ccircle cx='24' cy='40' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Physiotherapy", "MedicalBusiness"],
+  "name": "Sinapse Fisioterapia Especializada",
+  "image": "img/foto-equipe-estudio.jpg",
+  "telephone": "+55-71-99308-9926",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Amazonas, Rua Manoel Gomes de Mendonça, Sala 508",
+    "addressLocality": "Salvador",
+    "addressRegion": "BA",
+    "postalCode": "41830-380",
+    "addressCountry": "BR"
+  },
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "39"},
+  "areaServed": ["Salvador", "Litoral Norte da Bahia"],
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00"}
+  ],
+  "sameAs": ["https://www.instagram.com/sinapsefisioterapia"]
+}
+</script>
+<style>
+:root{
+  --blue:#1F4F8F; --blue-d:#173B6D; --blue-l:#E8F0FA;
+  --yellow:#F2B705; --yellow-l:#FFF6D6;
+  --green:#5FA832; --red:#D9382B;
+  --ink:#1B2433; --muted:#566074; --line:#E4E8EF;
+  --bg:#FFFEFA; --card:#fff; --wa:#128C4A; --wa-d:#0E7039;
+  --r:22px; --shadow:0 10px 30px -12px rgba(23,59,109,.25);
+  --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;color:var(--blue-d);font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,5.6vw,3.7rem)}
+h2{font-size:clamp(1.75rem,3.8vw,2.6rem)}
+h3{font-size:1.25rem}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.eyebrow::before{content:"";width:26px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--green),var(--yellow),var(--red))}
+.lead{color:var(--muted);font-size:1.08rem;max-width:62ch;margin-top:14px}
+.center{text-align:center}.center .lead{margin-inline:auto}.center .eyebrow{justify-content:center}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 14px;border-radius:8px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -10px rgba(18,140,74,.7)}
+.btn-wa:hover{background:var(--wa-d)}
+.btn-ghost{border-color:var(--blue);color:var(--blue)}
+.btn-ghost:hover{background:var(--blue-l)}
+.btn svg{width:22px;height:22px;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:100;background:rgba(255,254,250,.92);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+header.scrolled{border-color:var(--line);box-shadow:0 6px 20px -14px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:46px;height:auto;flex:none;border-radius:12px;background:#fff}
+footer .logo-mark{padding:3px}
+.logo b{display:block;font-family:'Fraunces',serif;font-weight:600;letter-spacing:.32em;font-size:1.1rem;color:var(--ink);line-height:1}
+.logo small{display:block;font-size:.58rem;letter-spacing:.18em;color:var(--muted);margin-top:5px;text-transform:uppercase}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav a.link{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--ink);padding:6px 0;position:relative}
+nav a.link::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--yellow);transition:width .25s}
+nav a.link:hover::after{width:100%}
+.nav .btn{min-height:44px;padding:0 20px;font-size:.92rem}
+.burger{display:none;width:48px;height:48px;border:0;background:var(--blue-l);border-radius:14px;cursor:pointer}
+.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2.5px;background:var(--blue-d);border-radius:2px;position:relative;margin:auto;transition:.25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{padding:48px 0 70px;background:radial-gradient(900px 500px at 90% -10%,var(--yellow-l),transparent 60%),radial-gradient(700px 500px at -10% 30%,var(--blue-l),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:500;box-shadow:var(--shadow);margin-bottom:22px}
+.badge i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(95,168,50,.2)}
+.hero p.lead{font-size:1.15rem;max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-note{margin-top:18px;font-size:.92rem;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+.hero-note span::before{content:"✓";color:var(--green);font-weight:700;margin-right:6px}
+.hero-photo{position:relative}
+.hero-photo::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border-radius:32px;background:linear-gradient(135deg,var(--yellow),var(--green) 60%,var(--blue));opacity:.22;z-index:0}
+.hero-photo img{position:relative;z-index:1;border-radius:28px;box-shadow:var(--shadow);width:100%;aspect-ratio:880/809;object-fit:cover;object-position:50% 100%}
+.float-card{position:absolute;z-index:2;left:-18px;bottom:24px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center}
+.float-card strong{font-family:'Fraunces',serif;font-size:1.6rem;color:var(--blue-d);line-height:1}
+.float-card small{display:block;color:var(--muted);font-size:.78rem;line-height:1.3}
+.stars{color:var(--yellow);letter-spacing:2px;font-size:.95rem}
+
+/* trust */
+.trust{padding:0;margin-top:-26px;position:relative;z-index:3}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:var(--r);box-shadow:var(--shadow);border:1px solid var(--line)}
+.trust-item{padding:26px 22px;text-align:center;border-right:1px solid var(--line)}
+.trust-item:last-child{border:0}
+.trust-item strong{display:block;font-family:'Fraunces',serif;font-size:1.9rem;color:var(--blue);line-height:1.1}
+.trust-item span{font-size:.9rem;color:var(--muted)}
+.trust-item strong span{font-size:inherit;color:inherit}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.card .ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;margin-bottom:18px}
+.card .ico svg{width:28px;height:28px}
+.card p{color:var(--muted);font-size:.97rem;margin-top:8px}
+.c-blue .ico{background:var(--blue-l);color:var(--blue)}
+.c-yellow .ico{background:var(--yellow-l);color:#9A6F00}
+.c-green .ico{background:#E8F5DF;color:#3D7A1B}
+.c-red .ico{background:#FDE9E7;color:var(--red)}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{border-radius:28px;box-shadow:var(--shadow);width:100%;object-fit:cover}
+.checks{list-style:none;margin-top:22px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:24px;height:24px;border-radius:50%;margin-top:2px;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+.band{background:var(--blue-d);color:#fff;border-radius:34px;padding:56px 44px;position:relative;overflow:hidden}
+.band h2,.band h3{color:#fff}
+.band .lead{color:#D5E2F5}
+.band .eyebrow{color:var(--yellow)}
+.band::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(242,183,5,.35),transparent 70%)}
+.band .split{position:relative;z-index:1}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.areas span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 16px;border-radius:999px;font-size:.92rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px;counter-reset:s}
+.step{position:relative;padding-top:8px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--yellow);color:var(--blue-d);font-family:'Fraunces',serif;font-weight:700;font-size:1.4rem;margin-bottom:16px;box-shadow:0 8px 18px -8px rgba(242,183,5,.9)}
+.step p{color:var(--muted);font-size:.96rem;margin-top:6px}
+
+/* team */
+.team-bg{background:linear-gradient(180deg,var(--blue-l),#fff)}
+.person{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:14px}
+.avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:700;color:#fff;flex:none;font-size:1.15rem}
+.person b{display:block;color:var(--blue-d)}
+.person span{font-size:.9rem;color:var(--muted)}
+
+/* gallery strip */
+.quote{background:var(--yellow-l);border-radius:var(--r);padding:34px;position:relative}
+.quote p{font-family:'Fraunces',serif;font-size:1.3rem;color:var(--blue-d);line-height:1.4}
+
+/* reviews */
+.review-card{max-width:760px;margin:44px auto 0;background:#fff;border:1px solid var(--line);border-radius:30px;padding:44px 32px;text-align:center;box-shadow:var(--shadow)}
+.review-card .big{font-family:'Fraunces',serif;font-size:4.2rem;color:var(--blue-d);line-height:1}
+.review-card .stars{font-size:1.5rem;margin:6px 0}
+.review-card p{color:var(--muted);margin:10px auto 26px;max-width:46ch}
+
+/* faq */
+.faq{max-width:820px;margin:44px auto 0;display:grid;gap:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;transition:box-shadow .2s}
+details[open]{box-shadow:var(--shadow);border-color:transparent}
+summary{list-style:none;cursor:pointer;padding:20px 24px;font-weight:700;color:var(--blue-d);display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.6rem;line-height:1;color:var(--blue);transition:transform .25s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 24px 22px;color:var(--muted)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.info{display:grid;gap:14px}
+.info-row{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.info-row .ico{width:44px;height:44px;border-radius:14px;background:var(--blue-l);color:var(--blue);display:grid;place-items:center;flex:none}
+.info-row svg{width:22px;height:22px}
+.info-row b{display:block;color:var(--blue-d)}
+.info-row span,.info-row a{color:var(--muted);font-size:.96rem}
+.hours{display:grid;grid-template-columns:auto auto;gap:2px 22px;font-size:.95rem;color:var(--muted);margin-top:4px}
+.map{border:0;width:100%;height:100%;min-height:300px;border-radius:22px;box-shadow:var(--shadow)}
+form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;margin-top:22px;display:grid;gap:14px;box-shadow:var(--shadow)}
+label{font-weight:700;font-size:.9rem;color:var(--blue-d);display:grid;gap:6px}
+input,select{font:inherit;min-height:52px;border:1.5px solid #CBD3DF;border-radius:14px;padding:0 16px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus{outline:3px solid rgba(31,79,143,.25);border-color:var(--blue)}
+.form-note{font-size:.8rem;color:var(--muted)}
+
+/* footer */
+footer{background:#14223A;color:#C8D3E6;padding:56px 0 30px}
+footer .logo b{color:#fff}
+footer .logo small{color:#8FA3C4}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer h3{color:#fff;font-family:'DM Sans',sans-serif;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px;font-size:.95rem}
+footer a{text-decoration:none}footer a:hover{color:var(--yellow)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:22px;font-size:.84rem;color:#8FA3C4;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+/* floating wa */
+.fab{position:fixed;right:18px;bottom:18px;z-index:150;width:64px;height:64px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(18,140,74,.7);text-decoration:none;transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:34px;height:34px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.fab::before{animation:none}*{transition:none!important}}
+
+/* animações leves */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--green),var(--yellow),var(--red));z-index:300;pointer-events:none}
+.hero-in>*{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero-in>*:nth-child(1){animation-delay:.05s}
+.hero-in>*:nth-child(2){animation-delay:.18s}
+.hero-in>*:nth-child(3){animation-delay:.32s}
+.hero-in>*:nth-child(4){animation-delay:.46s}
+.hero-in>*:nth-child(5){animation-delay:.6s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero-photo{animation:pop 1s .2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.96) translateY(16px)}to{opacity:1;transform:none}}
+.float-card{animation:bob 5.5s ease-in-out 1.4s infinite}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.card .ico{transition:transform .3s ease}
+.card:hover .ico{transform:rotate(-6deg) scale(1.08)}
+.split>.rv>img{transform:scale(1.045);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.split>.rv.in>img{transform:none}
+.step::before{transition:transform .4s ease}
+.step:hover::before{transform:scale(1.1) rotate(-5deg)}
+@media (prefers-reduced-motion:reduce){
+  .hero-in>*,.hero-photo{animation:none!important;opacity:1!important;transform:none!important}
+  .float-card{animation:none!important}
+  .split>.rv>img{transform:none!important}
+  .progress{display:none}
+}
+
+/* responsive */
+@media (max-width:980px){
+  section{padding:64px 0}
+  .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+  .hero-grid{gap:36px}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-item:nth-child(2){border-right:0}
+  .trust-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{padding:44px 26px}
+  .map{min-height:320px}
+}
+@media (max-width:820px){
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:72px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(0,0,0,.3);display:none;padding:10px 20px 22px}
+  nav.open{display:block}
+  nav ul{flex-direction:column;align-items:stretch;gap:0}
+  nav a.link{display:block;padding:15px 4px;border-bottom:1px solid var(--line);font-size:1.05rem}
+  nav li:last-child{margin-top:16px}
+  nav li:last-child .btn{width:100%}
+  .hide-m{display:none}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  .grid3,.steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding-top:30px}
+  .hero-cta .btn{width:100%}
+  .float-card{left:10px;bottom:-18px}
+  .trust-item{padding:20px 12px}
+  .trust-item strong{font-size:1.55rem}
+  .fab{width:60px;height:60px}
+  form{padding:20px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header id="topo">
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" aria-label="Sinapse Fisioterapia Especializada, página inicial">
+      <img class="logo-mark" src="img/logo-cerebro.png" width="120" height="118" alt="" aria-hidden="true">
+      <span><b>SINAPSE</b><small>Fisioterapia Especializada</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" aria-label="Menu principal">
+      <ul>
+        <li><a class="link" href="#especialidades">Especialidades</a></li>
+        <li><a class="link" href="#domiciliar">Atendimento domiciliar</a></li>
+        <li><a class="link" href="#equipe">Equipe</a></li>
+        <li><a class="link" href="#avaliacoes">Avaliações</a></li>
+        <li><a class="link" href="#contato">Contato</a></li>
+        <li><a class="btn btn-wa" href="https://wa.me/5571993089926?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o" target="_blank" rel="noopener">Agendar avaliação</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="hero-in">
+      <span class="badge"><i></i> Salvador e Litoral Norte · Clínica e domicílio</span>
+      <h1>Fisioterapia especializada para devolver <em style="color:var(--blue);font-style:normal">autonomia</em> e qualidade de vida.</h1>
+      <p class="lead">Reabilitação neurofuncional, vestibular e ocular, RPG e fisioterapia ortopédica, com avaliação detalhada e um plano de cuidado pensado para a sua realidade.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa" href="https://wa.me/5571993089926?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4h.1c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.2 1.8.8 2.5.9 3.4.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#especialidades">Conheça as especialidades</a>
+      </div>
+      <div class="hero-note"><span>Avaliação individualizada</span><span>Equipe especializada</span><span>Atendimento humanizado</span></div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/foto-equipe-estudio.jpg" width="880" height="809" alt="Dois fisioterapeutas da Sinapse sorrindo, de jaleco com o logo da clínica, em fundo claro de estúdio" fetchpriority="high">
+      <div class="float-card" aria-label="Avaliação 4,9 no Google">
+        <strong>4,9</strong>
+        <div><span class="stars" aria-hidden="true">★★★★★</span><small>39 avaliações no Google</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="wrap">
+    <div class="trust-grid rv">
+      <div class="trust-item"><strong><span data-count="8">8</span> anos</strong><span>de história cuidando de pessoas</span></div>
+      <div class="trust-item"><strong><span data-count="4.9" data-dec="1">4,9</span> ★</strong><span>nota no Google (39 avaliações)</span></div>
+      <div class="trust-item"><strong>Clínica + casa</strong><span>Salvador e Litoral Norte</span></div>
+      <div class="trust-item"><strong>Especializada</strong><span>neuro, vestibular e ocular</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ESPECIALIDADES -->
+<section id="especialidades">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Especialidades</span>
+      <h2>Cuidado especializado para cada fase da recuperação</h2>
+      <p class="lead">Mais do que exercícios: uma avaliação criteriosa e um plano individual, acompanhado de perto pela nossa equipe.</p>
+    </div>
+    <div class="grid3">
+      <article class="card c-blue rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 4 10.6c0 1 .4 1.9 1.1 2.5A3.6 3.6 0 0 0 5 14a3.5 3.5 0 0 0 3 3.5V21h3V3.2A3.5 3.5 0 0 0 9.5 3z"/><path d="M14.5 3A3.5 3.5 0 0 1 18 7.3a3.5 3.5 0 0 1 2 3.3c0 1-.4 1.9-1.1 2.5.1.3.1.6.1.9a3.5 3.5 0 0 1-3 3.5V21h-2"/></svg></div>
+        <h3>Neurofuncional</h3>
+        <p>Habilitação e reabilitação para pessoas com condições neurológicas, incluindo a recuperação após AVC, com foco em movimento, equilíbrio e independência.</p>
+      </article>
+      <article class="card c-yellow rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/><path d="M5 5l2 2M19 5l-2 2"/></svg></div>
+        <h3>Vestibular</h3>
+        <p>Avaliação e reabilitação de tontura, desequilíbrio e sensação de instabilidade, para você recuperar segurança no dia a dia.</p>
+      </article>
+      <article class="card c-green rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Ocular</h3>
+        <p>Reabilitação voltada à função visual, com recursos e avaliações específicos que fazem parte da nossa rotina de atendimento.</p>
+      </article>
+      <article class="card c-red rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6M8 21l2-8M16 21l-2-8M7 10h10"/></svg></div>
+        <h3>RPG</h3>
+        <p>Reeducação Postural Global: trabalho cuidadoso de postura e cadeias musculares, com atenção à causa e não só ao sintoma.</p>
+      </article>
+      <article class="card c-blue rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a3 3 0 0 0 6 0V3M9 12v4a4 4 0 0 0 8 0v-2"/><circle cx="17" cy="11" r="2"/></svg></div>
+        <h3>Ortopédica</h3>
+        <p>Tratamento de dores e limitações do sistema musculoesquelético, com plano de exercícios e orientações para o seu dia a dia.</p>
+      </article>
+      <article class="card c-yellow rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9-9.3C1.8 8.6 3.5 5 7 5c2 0 3.5 1.2 5 3 1.5-1.8 3-3 5-3 3.5 0 5.2 3.6 4 6.7-2 4.9-9 9.3-9 9.3z"/></svg></div>
+        <h3>Fisioterapia para idosos</h3>
+        <p>Cuidado voltado a mobilidade, equilíbrio e prevenção de quedas, respeitando o ritmo e os objetivos de cada pessoa.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DOMICILIAR -->
+<section id="domiciliar" style="padding-top:0">
+  <div class="wrap">
+    <div class="band rv">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Atendimento domiciliar</span>
+          <h2>A fisioterapia vai até você, com o mesmo padrão da clínica</h2>
+          <p class="lead">Para quem tem dificuldade de locomoção ou precisa de mais conforto durante a recuperação, levamos o atendimento especializado até a sua casa.</p>
+          <div class="areas"><span>Salvador</span><span>Litoral Norte</span></div>
+          <p style="margin-top:28px"><a class="btn btn-wa" href="https://wa.me/5571993089926?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20o%20atendimento%20domiciliar" target="_blank" rel="noopener">Quero atendimento em casa</a></p>
+        </div>
+        <ul class="checks" style="color:#E6EEFA">
+          <li>Avaliação completa no ambiente em que você vive</li>
+          <li>Orientações práticas para a família e cuidadores</li>
+          <li>Plano de cuidado adaptado à rotina e ao espaço da casa</li>
+          <li>Acompanhamento próximo da evolução</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona" style="padding-top:20px">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro contato à sua evolução</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h3>Você chama no WhatsApp</h3><p>Conte rapidamente o que está acontecendo e escolha entre atendimento na clínica ou em casa.</p></div>
+      <div class="step rv"><h3>Avaliação inicial</h3><p>Escuta atenta e avaliação fisioterapêutica detalhada para entender suas necessidades.</p></div>
+      <div class="step rv"><h3>Plano individualizado</h3><p>Objetivos claros e condutas definidas de acordo com a sua história e rotina.</p></div>
+      <div class="step rv"><h3>Acompanhamento</h3><p>Reavaliações e ajustes ao longo do tratamento, com a equipe sempre por perto.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section id="equipe" class="team-bg">
+  <div class="wrap split">
+    <div class="rv">
+      <img src="img/foto-atendimento-ocular.jpg" width="1320" height="998" loading="lazy" style="aspect-ratio:4/3.4" alt="Fisioterapeuta Rafael Monteiro de jaleco manuseando uma maleta de recursos terapêuticos, ao lado de uma tabela de acuidade visual e de uma estante de materiais de reabilitação">
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Sobre a Sinapse</span>
+      <h2>Ciência, técnica e um olhar humano</h2>
+      <p class="lead">A Sinapse nasceu para oferecer fisioterapia com profundidade técnica em áreas pouco exploradas, como a reabilitação vestibular e ocular, sem abrir mão do acolhimento. Em 8 anos, construímos relações de confiança com pacientes e famílias.</p>
+      <div class="person"><div class="avatar" style="background:var(--blue)">RM</div><div><b>Rafael Monteiro</b><span>Fisioterapeuta</span></div></div>
+      <div class="person"><div class="avatar" style="background:var(--green)">BB</div><div><b>Bianca Barreto</b><span>Fisioterapeuta</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VÍNCULO -->
+<section style="padding-bottom:20px">
+  <div class="wrap split">
+    <div class="rv" style="order:2">
+      <img src="img/foto-rafael-paciente.jpg" width="1200" height="1191" loading="lazy" style="aspect-ratio:1/1;object-position:50% 25%" alt="Fisioterapeuta Rafael Monteiro ao lado de um paciente, ambos sorrindo, em área externa com jardim e parede de cobogó à noite">
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Cuidado que cria vínculo</span>
+      <h2>Cada paciente é único. O cuidado também.</h2>
+      <p class="lead">Escutamos sua história antes de propor qualquer conduta. O acompanhamento é próximo, as orientações são claras e cada conquista é celebrada junto com você e sua família.</p>
+      <ul class="checks">
+        <li>Linguagem simples e orientações que você entende</li>
+        <li>Família e cuidadores incluídos no processo</li>
+        <li>Metas realistas, revisadas a cada etapa</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section id="avaliacoes">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Avaliações</span>
+      <h2>Quem cuida, a gente deixa as notas falarem</h2>
+    </div>
+    <div class="review-card rv">
+      <div class="big">4,9</div>
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <strong style="color:var(--blue-d)">39 avaliações no Google</strong>
+      <p>Veja os relatos reais de pacientes e familiares que já passaram pela Sinapse.</p>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=SINAPSE+Fisioterapia+Especializada+Salvador" target="_blank" rel="noopener">Ver avaliações no Google</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:20px">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas que sempre recebemos</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Como funciona a primeira avaliação?</summary><p>É uma conversa detalhada seguida de uma avaliação fisioterapêutica. A partir dela definimos objetivos e o plano de atendimento. Se tiver exames, laudos ou relatórios, leve para a consulta.</p></details>
+      <details><summary>Preciso de pedido médico?</summary><p>Para a avaliação fisioterapêutica, não é obrigatório. Se houver indicação médica, laudos ou exames, eles ajudam bastante. Em caso de reembolso por plano de saúde, confirme as regras com a sua operadora.</p></details>
+      <details><summary>Vocês atendem em casa? Onde?</summary><p>Sim. Fazemos atendimento domiciliar em Salvador e no Litoral Norte. Chame no WhatsApp para confirmar a disponibilidade na sua região.</p></details>
+      <details><summary>Qual a diferença entre fisioterapia vestibular, ocular e neurofuncional?</summary><p>A neurofuncional cuida de alterações do movimento e da função causadas por condições neurológicas. A vestibular trata tontura e desequilíbrio. A ocular trabalha a função visual. Na avaliação, identificamos o que faz sentido para o seu caso.</p></details>
+      <details><summary>Como agendo e quais são os horários?</summary><p>O agendamento é feito pelo WhatsApp. Atendemos de segunda a sexta, das 8h às 20h, e aos sábados, das 8h às 12h.</p></details>
+      <details><summary>Quais as formas de pagamento e convênios?</summary><p>Chame a nossa equipe no WhatsApp para saber sobre valores, formas de pagamento e possibilidade de reembolso.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" style="background:linear-gradient(180deg,#fff,var(--blue-l))">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Contato</span>
+      <h2>Vamos conversar sobre o seu cuidado?</h2>
+      <p class="lead">Chame no WhatsApp ou venha nos visitar em Salvador.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="rv">
+        <div class="info">
+          <div class="info-row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Endereço</b><span>Rua Amazonas, Rua Manoel Gomes de Mendonça, Sala 508 (ao lado do nº 55, Empresarial)<br>Salvador – BA · CEP 41830-380</span><br><a href="https://www.google.com/maps/search/?api=1&query=Rua+Amazonas+Manoel+Gomes+de+Mendon%C3%A7a+Salvador+BA+41830-380" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">Como chegar →</a></div></div>
+          <div class="info-row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Horário de atendimento</b><div class="hours"><span>Segunda a sexta</span><span>08h às 20h</span><span>Sábado</span><span>08h às 12h</span><span>Domingo</span><span>Fechado</span></div></div></div>
+          <div class="info-row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><b>Telefone e WhatsApp</b><br><a href="tel:+5571993089926">(71) 99308-9926</a></div></div>
+          <div class="info-row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></div><div><b>Instagram</b><br><a href="https://www.instagram.com/sinapsefisioterapia" target="_blank" rel="noopener">@sinapsefisioterapia</a></div></div>
+        </div>
+        <form id="form" aria-label="Formulário de contato">
+          <label>Seu nome<input name="nome" required autocomplete="name" placeholder="Como podemos te chamar?"></label>
+          <label>Seu telefone<input name="tel" type="tel" required autocomplete="tel" placeholder="(71) 99999-9999"></label>
+          <label>Como você prefere o atendimento?
+            <select name="tipo"><option>Na clínica</option><option>Em casa (domiciliar)</option><option>Ainda não sei</option></select>
+          </label>
+          <label>Em que podemos ajudar?
+            <select name="area"><option>Neurofuncional</option><option>Vestibular (tontura)</option><option>Ocular</option><option>RPG / postura</option><option>Ortopédica</option><option>Fisioterapia para idosos</option><option>Outro / não sei</option></select>
+          </label>
+          <button class="btn btn-wa" type="submit">Enviar pelo WhatsApp</button>
+          <p class="form-note">Ao enviar, você abre uma conversa no WhatsApp com os dados preenchidos. Não guardamos informações neste site.</p>
+        </form>
+      </div>
+      <div class="rv">
+        <iframe class="map" title="Mapa com a localização da Sinapse Fisioterapia em Salvador" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Amazonas+Manoel+Gomes+de+Mendon%C3%A7a+Salvador+BA+41830-380&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#inicio" aria-label="Voltar ao topo">
+          <img class="logo-mark" src="img/logo-cerebro.png" width="120" height="118" alt="" aria-hidden="true">
+          <span><b>SINAPSE</b><small>Fisioterapia Especializada</small></span>
+        </a>
+        <p style="margin-top:16px;max-width:36ch;font-size:.95rem">Fisioterapia neurofuncional, vestibular, ocular, RPG e atendimento domiciliar em Salvador e Litoral Norte.</p>
+      </div>
+      <div>
+        <h3>Navegue</h3>
+        <ul><li><a href="#especialidades">Especialidades</a></li><li><a href="#domiciliar">Atendimento domiciliar</a></li><li><a href="#equipe">Equipe</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul>
+      </div>
+      <div>
+        <h3>Fale com a gente</h3>
+        <ul><li><a href="https://wa.me/5571993089926" target="_blank" rel="noopener">WhatsApp (71) 99308-9926</a></li><li><a href="https://www.instagram.com/sinapsefisioterapia" target="_blank" rel="noopener">@sinapsefisioterapia</a></li><li>Seg a sex 8h–20h · Sáb 8h–12h</li></ul>
+      </div>
+    </div>
+    <div class="copy"><span>© <span id="ano">2026</span> Sinapse Fisioterapia Especializada. Todos os direitos reservados.</span><span>O conteúdo deste site é informativo e não substitui avaliação profissional.</span></div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5571993089926?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o" target="_blank" rel="noopener" aria-label="Falar com a Sinapse pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4h.1c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.9-9.8 9.9zm5.4-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.2 1.8.8 2.5.9 3.4.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script>
+(function(){
+  var h=document.querySelector('header'),b=document.getElementById('burger'),m=document.getElementById('menu');
+  function sc(){h.classList.toggle('scrolled',window.scrollY>8)}sc();window.addEventListener('scroll',sc,{passive:true});
+  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  document.getElementById('ano').textContent=new Date().getFullYear();
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    var pg=document.getElementById('progress'),tk=false;
+    function prog(){var d=document.documentElement,max=d.scrollHeight-window.innerHeight;pg.style.transform='scaleX('+(max>0?Math.min(1,window.scrollY/max):0)+')';tk=false}
+    window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(prog)}},{passive:true});prog();
+    var cs=document.querySelectorAll('[data-count]');
+    if('IntersectionObserver' in window&&cs.length){
+      var co=new IntersectionObserver(function(es){es.forEach(function(e){
+        if(!e.isIntersecting)return;co.unobserve(e.target);
+        var el=e.target,end=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),t0=null,dur=1400;
+        function fmt(v){return v.toFixed(dec).replace('.',',')}
+        function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur),v=end*(1-Math.pow(1-p,3));el.textContent=fmt(v);if(p<1)requestAnimationFrame(step);else el.textContent=fmt(end)}
+        requestAnimationFrame(step);
+      })},{threshold:.6});
+      cs.forEach(function(c){co.observe(c)});
+    }
+  }
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el,i){el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target;
+    var t='Olá, meu nome é '+f.nome.value.trim()+'. Gostaria de agendar uma avaliação.\nAtendimento: '+f.tipo.value+'\nÁrea de interesse: '+f.area.value+'\nMeu telefone: '+f.tel.value.trim();
+    window.open('https://wa.me/5571993089926?text='+encodeURIComponent(t),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
